@@ -1,10 +1,10 @@
-# Text Parser
+# Pull Up Tutor
 
-Untuk parsing terminal text kamu lebih oke!
+Latian biar kamu bisa git pull!
 
 ## Install
 ```
-git clone https://github.com/b4rb4r4s0be3kh/tparser
-cd tparser
+git clone https://github.com/b4rb4r4s0be3kh/pullup
+cd pullup
 ./setup.sh
 ```
